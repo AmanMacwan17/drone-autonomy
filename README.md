@@ -1,3 +1,5 @@
+readme created with ai
+
 # AI-assisted drone landing
 
 A UC Irvine EECS 195 team project that used battery telemetry to evaluate whether a quadcopter should hold its current mode or land. The Orange Pi read telemetry from the flight controller over MAVLink and sent battery data to an LLM through Portkey.
